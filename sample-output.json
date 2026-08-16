@@ -1,0 +1,80 @@
+[
+  {
+    "id": 53248080,
+    "title": "Jeep Wrangler Willys Sport 2021 Gray",
+    "description": "Jeep Wrangler 2020 model is available for inspection just like brand new accident free just call...",
+    "price": 66000000,
+    "priceText": "₦ 66,000,000",
+    "region": "Central Business District",
+    "regionParent": "Abuja (FCT)",
+    "category": "Cars",
+    "categorySlug": "cars",
+    "attributes": {
+      "Condition": "Foreign Used",
+      "Transmission": "Automatic",
+      "Mileage": "59000 km"
+    },
+    "image": "https://pictures-nigeria.jijistatic.net/198771226.webp",
+    "imagesCount": 11,
+    "isVerifiedSeller": true,
+    "url": "https://jiji.ng/central-business-district/cars/jeep-wrangler-willys-sport-2021-gray.html",
+    "country": "ng"
+  },
+  {
+    "id": 51903442,
+    "title": "Toyota Corolla 2015 Silver",
+    "description": "Clean Nigerian used Toyota Corolla, first body, AC chilling, buy and drive...",
+    "price": 12500000,
+    "priceText": "₦ 12,500,000",
+    "region": "Ikeja",
+    "regionParent": "Lagos",
+    "category": "Cars",
+    "categorySlug": "cars",
+    "attributes": {
+      "Condition": "Nigerian Used",
+      "Transmission": "Automatic",
+      "Mileage": "142000 km"
+    },
+    "image": "https://pictures-nigeria.jijistatic.net/187442013.webp",
+    "imagesCount": 8,
+    "isVerifiedSeller": false,
+    "url": "https://jiji.ng/ikeja/cars/toyota-corolla-2015-silver.html",
+    "country": "ng",
+    "viewsCount": 514,
+    "favoritesCount": 10,
+    "dateCreated": "Thu, 28 May 2026 19:59:24 GMT",
+    "phone": "2348086865618",
+    "seller": {
+      "name": "EU REALITY SOLUTIONS",
+      "url": "https://jiji.ng/shop/eurealitysolutions",
+      "advertsCount": 17,
+      "feedbackCount": 1,
+      "memberSince": "5 y 8 m",
+      "lastSeen": "10 hours ago",
+      "isPremium": true,
+      "labels": ["1+ years on Jiji"],
+      "responseTime": "Typically replies within minutes"
+    }
+  },
+  {
+    "id": 49118276,
+    "title": "Apple MacBook Pro 14 M3 512GB",
+    "description": "UK used MacBook Pro M3, battery health 98%, comes with charger...",
+    "price": 1450000,
+    "priceText": "KSh 1,450,000",
+    "region": "Nairobi Central",
+    "regionParent": "Nairobi",
+    "category": "Laptops & Computers",
+    "categorySlug": "computers-and-laptops",
+    "attributes": {
+      "Condition": "Foreign Used",
+      "RAM": "16 GB",
+      "Storage Capacity": "512 GB"
+    },
+    "image": "https://pictures-kenya.jijistatic.net/162209884.webp",
+    "imagesCount": 5,
+    "isVerifiedSeller": true,
+    "url": "https://jiji.co.ke/nairobi-central/computers-and-laptops/apple-macbook-pro-14-m3-512gb.html",
+    "country": "ke"
+  }
+]

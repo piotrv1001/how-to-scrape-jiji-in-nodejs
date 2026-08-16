@@ -1,0 +1,27 @@
+{
+  "name": "how-to-scrape-jiji-in-nodejs",
+  "version": "1.0.0",
+  "description": "Example Node.js project showing how to scrape Jiji marketplace listings across Nigeria, Kenya, Ghana, Tanzania and Uganda using an Apify actor.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "jiji",
+    "classifieds",
+    "africa",
+    "nigeria",
+    "kenya",
+    "scraper",
+    "apify",
+    "nodejs",
+    "web-scraping",
+    "lead-generation"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "apify-client": "^2.10.0",
+    "dotenv": "^16.4.5"
+  }
+}
