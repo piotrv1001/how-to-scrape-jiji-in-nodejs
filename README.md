@@ -4,6 +4,8 @@ This repository shows how to scrape [Jiji](https://jiji.ng) — Africa's largest
 
 Instead of building a scraper from scratch — and, more to the point, instead of sourcing residential proxies in five African countries — this example calls a ready-made Apify actor and processes the structured results.
 
+![Jiji scraper results](./jiji_results.png)
+
 ## What this example does
 
 - Calls the `piotrv1001/jiji-listings-scraper` actor on Apify
@@ -112,7 +114,7 @@ A trimmed example response is in [`sample-output.json`](./sample-output.json). L
 
 - `id`, `title`, `description`, `url`, `country`
 - `price`, `priceText` (numeric value plus the local-currency string)
-- `region`, `regionParent`, `category`, `categorySlug`
+- `region`, `regionParent`, `regionText`, `category`, `categorySlug`
 - `attributes` (category-specific key/value map), `image`, `imagesCount`, `isVerifiedSeller`
 
 With `scrapeItemDetails: true`, each record also carries:

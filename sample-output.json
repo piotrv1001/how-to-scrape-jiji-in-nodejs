@@ -18,7 +18,8 @@
     "imagesCount": 11,
     "isVerifiedSeller": true,
     "url": "https://jiji.ng/central-business-district/cars/jeep-wrangler-willys-sport-2021-gray.html",
-    "country": "ng"
+    "country": "ng",
+    "regionText": "Abuja (FCT), Central Business District"
   },
   {
     "id": 51903442,
@@ -52,9 +53,12 @@
       "memberSince": "5 y 8 m",
       "lastSeen": "10 hours ago",
       "isPremium": true,
-      "labels": ["1+ years on Jiji"],
+      "labels": [
+        "1+ years on Jiji"
+      ],
       "responseTime": "Typically replies within minutes"
-    }
+    },
+    "regionText": "Lagos, Ikeja"
   },
   {
     "id": 49118276,
@@ -75,6 +79,7 @@
     "imagesCount": 5,
     "isVerifiedSeller": true,
     "url": "https://jiji.co.ke/nairobi-central/computers-and-laptops/apple-macbook-pro-14-m3-512gb.html",
-    "country": "ke"
+    "country": "ke",
+    "regionText": "Nairobi, Nairobi Central"
   }
 ]
